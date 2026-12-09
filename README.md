@@ -153,3 +153,9 @@ These projects form the backbone of shadcn/studio, allowing us to build a powerf
 - [Freebies](https://themeselection.com/item/category/freebies/)
 - [Free Admin Templates](https://themeselection.com/item/category/free-admin-templates/)
 - [Bootstrap 5 CheatSheet](https://bootstrap-cheatsheet.themeselection.com/)
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
