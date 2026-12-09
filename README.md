@@ -159,3 +159,18 @@ These projects form the backbone of shadcn/studio, allowing us to build a powerf
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Released under MIT.
 If this helps you, drop a ⭐.
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/Houssemdell/shadcn-studio/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
